@@ -1,0 +1,92 @@
+{
+  "version": "0.1.0-beta",
+  "game_version": "1.1.5.0",
+  "build": 4169145,
+  "size": 60494464,
+  "sha256": "3c9284ff5beddebbdec2d127ffb42ad3c488c8eea38c9a29718c32a09cdfbea3",
+  "patches": {
+    "PCF": {
+      "description": "Recover existing package processing context to address startup crashes.",
+      "edits": [
+        {
+          "offset": 7811536,
+          "before": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "after": "80b8e40a0000050f8491ab740180b8e40a000003740980b8e40a0000047544448b90c0090000443b1373384d69da401b00004c035b784939c375284d69d2b80100004c8b9b800000004d85db74154d01da493902750d4c89d748897c2430e955ab7401e932ab7401"
+        },
+        {
+          "offset": 32234853,
+          "before": "80b8e40a000005751a",
+          "after": "e966548bfecccccccc"
+        }
+      ]
+    },
+    "PSARC24": {
+      "description": "Expand Static PSARC to 24 MiB and increase parent and overall memory budgets by 8 MiB; reduce CPU Unaccounted by 6.75 MiB.",
+      "edits": [
+        {
+          "offset": 3872821,
+          "before": "0000201a03000000",
+          "after": "0000a01a03000000"
+        },
+        {
+          "offset": 46458328,
+          "before": "0000404400000000",
+          "after": "0000c04400000000"
+        },
+        {
+          "offset": 46462392,
+          "before": "0000940000000000",
+          "after": "0000800100000000"
+        },
+        {
+          "offset": 46463192,
+          "before": "0050830000000000",
+          "after": "0050170000000000"
+        }
+      ]
+    },
+    "LUT8": {
+      "description": "Expand LUT from 4 to 8 MiB and reduce Render Buffer by 4 MiB.",
+      "edits": [
+        {
+          "offset": 46463864,
+          "before": "0000400000000000",
+          "after": "0000800000000000"
+        },
+        {
+          "offset": 46463928,
+          "before": "0000004c00000000",
+          "after": "0000c04b00000000"
+        }
+      ]
+    },
+    "DevMode": {
+      "description": "Enable additional engine settings and diagnostics.",
+      "edits": [
+        {
+          "offset": 3968411,
+          "before": "888f3d3f000088972f3f0000",
+          "after": "88973d3f0000888f2f3f0000"
+        }
+      ]
+    }
+  },
+  "output_hashes": {
+    "": "3c9284ff5beddebbdec2d127ffb42ad3c488c8eea38c9a29718c32a09cdfbea3",
+    "PCF": "2b6e05eb8093cfac5fa1af7b687cd08ccefa22b10dfad1949793b026009a9f30",
+    "PSARC24": "5ef026da9a9b5dcf51e4774409ae7783c74eb336b2ac0b387fdd83d666ec5d5d",
+    "PCF,PSARC24": "698d3c29ac0cace39143b4bbdc9f5f98f59368ce4e79711d9cd1a4074ecdcb59",
+    "LUT8": "a8118a6c948a1bd7462dcc0753097911cff57e564f431b8f881d4c26d55c3549",
+    "PCF,LUT8": "b7084d3ce05a10e2ffe311e8fa9e740933ec3ac8fa28fb50844182ac23790ca2",
+    "PSARC24,LUT8": "5fea7256c56fbf5bd6eef483e1d5672ee99955ab7d5fbcf649e58db8abf4b0d8",
+    "PCF,PSARC24,LUT8": "f838348986cccf429122b9486beafc7aee27fc53deea0c890f817832ac247b14",
+    "DevMode": "3e967b071904d0c5add4ce081c3b88d94c4f582cc94e5013ab1c5973bc912b98",
+    "PCF,DevMode": "3c22d60f877abe99a4df250bd7aeb3a5aa211cbf2d16970c63395eada0b417a0",
+    "PSARC24,DevMode": "abdb4bc598bd8b024bd80b41c184fc307e903d1eb4e5ba1e9e991e686bc9fe70",
+    "PCF,PSARC24,DevMode": "4e62c1b721157a2035a6fcbe1c15a8a69cfdcc0d66a792c23311035e05c7419d",
+    "LUT8,DevMode": "2a719cc0c391ba1f3302b7cca1d77bc8c824ffad77241ef40a8414f63444bf63",
+    "PCF,LUT8,DevMode": "d6e4c4556ce4ba9014d71c0b37bd81872409fbb02e0ad3868e04089533d8432c",
+    "PSARC24,LUT8,DevMode": "3156f930ab7a09db6204b6a0053c78fc3247687b17f24c55a178fe401150aed3",
+    "PCF,PSARC24,LUT8,DevMode": "ed2ff011967d40bb28a6634f0fe161bfb97697f91bab04b9d664b50fed431c02"
+  }
+}

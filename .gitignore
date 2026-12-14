@@ -1,0 +1,20 @@
+# macOS system files
+.DS_Store
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# executables
+*.exe
+*.exe.orig
+
+# Crash dumps and diagnostic logs
+*.dmp
+*.dmp.zip
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
