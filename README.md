@@ -2,7 +2,7 @@
 
 Version 0.1.0 beta · LonelyBob
 
-Supports only the clean `tlou-i-l.exe` v1.1.5.0, build 4169145, 60,494,464 bytes. The standard `tlou-i.exe` is not supported. Storefront is not relevant Steam and Epic Games distribute the same exe but with different library files for their store features. Original SHA-256: `3c9284ff5beddebbdec2d127ffb42ad3c488c8eea38c9a29718c32a09cdfbea3`.
+Supports only the `tlou-i-l.exe` v1.1.5.0, build 4169145, 60,494,464 bytes. The standard `tlou-i.exe` is not supported. Storefront is not relevant Steam and Epic Games distribute the same exe but with different library files for their store features. Original SHA-256: `3c9284ff5beddebbdec2d127ffb42ad3c488c8eea38c9a29718c32a09cdfbea3`.
 
 ## Web / Android / Windows / Linux / macOS
 
